@@ -1,0 +1,1 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.\nplugins {\n  alias(libs.plugins.android.application) apply false\n  alias(libs.plugins.compose.compiler) apply false\n  alias(libs.plugins.kotlin.serialization) apply false\n}
